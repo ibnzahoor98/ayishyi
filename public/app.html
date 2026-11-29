@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-en="Explore food in Riyadh | Ayishyi" data-ar="استكشف أكل الرياض | أي شي">Explore food in Riyadh | Ayishyi</title>
+<meta name="description" content="Swipe right on what you crave: shawarma, burgers, broast, mandi, falafel and kunafa from Riyadh restaurants, with estimated prices and calories." data-en="Swipe right on what you crave: shawarma, burgers, broast, mandi, falafel and kunafa from Riyadh restaurants, with estimated prices and calories." data-ar="اسحب يمين على اللي تشتهيه: شاورما، برجر، بروست، مندي، فلافل وكنافة من مطاعم الرياض، مع أسعار وسعرات تقديرية.">
+<link rel="canonical" href="https://ayishyi.com/app">
+<link rel="alternate" hreflang="en" href="https://ayishyi.com/app">
+<link rel="alternate" hreflang="ar" href="https://ayishyi.com/ar/app">
+<link rel="alternate" hreflang="x-default" href="https://ayishyi.com/app">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ayishyi | أي شي">
+<meta property="og:title" content="Explore food in Riyadh | Ayishyi">
+<meta property="og:description" content="Swipe right on what you crave: shawarma, burgers, broast, mandi, falafel and kunafa from Riyadh restaurants, with estimated prices and calories.">
+<meta property="og:url" content="https://ayishyi.com/app">
+<meta property="og:image" content="https://ayishyi.com/img/wrap-lavash.jpg">
+<meta property="og:locale" content="en_SA">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f1e9">
+<meta name="geo.region" content="SA-01">
+<meta name="geo.placename" content="Riyadh">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+
+</head>
+<body class="app-body">
+
+<a class="skip" href="#main"><span class="en">Skip to the cards</span><span class="ar" lang="ar">تخطَّ إلى البطاقات</span></a>
+<header class="nav app-bar">
+  <div class="container nav__in">
+    <a class="brand" href="/" data-keep-lang aria-label="Ayishyi home"><svg class="brand__logo" viewBox="0 0 40 40" aria-hidden="true"><rect class="logo__back" x="5" y="6" width="21" height="28" rx="6" transform="rotate(-12 15.5 20)"/><rect class="logo__front" x="13" y="5" width="22" height="29" rx="6.5" transform="rotate(8 24 19.5)"/><path class="logo__heart" transform="translate(17.2 13.4) scale(0.56) rotate(8 12 12)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="en">Ayishyi</span><span class="ar" lang="ar">أي شي</span></a>
+    <div class="nav__actions" style="margin-inline-start:auto">
+      <button class="lang" type="button" data-lang-toggle><span class="en" lang="ar">عربي</span><span class="ar" lang="en">English</span></button>
+      <button class="icon-btn icon-btn--bar" type="button" data-sound-toggle aria-label="Sound"></button>
+      <button class="btn btn--sm cravings-btn" type="button" id="open-cravings"><svg class="cravings-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="cravings-btn__label"><span class="en">Cravings</span><span class="ar" lang="ar">مفضلتي</span></span> <span class="count" id="crave-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <h1 class="visually-hidden"><span class="en">Explore Riyadh food</span><span class="ar" lang="ar">استكشف أكل الرياض</span></h1>
+  <div class="container searchbar">
+    <form class="search" role="search" id="search-form">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="visually-hidden" for="q"><span class="en">What do you want to eat?</span><span class="ar" lang="ar">وش تشتهي تاكل؟</span></label>
+      <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" data-i18n-attr="placeholder" data-en-placeholder="Shawarma, burger, kunafa…" data-ar-placeholder="شاورما، برجر، كنافة…" placeholder="Shawarma, burger, kunafa…">
+    </form>
+    <div class="chip-row" id="cats" role="group" aria-label="Food" data-i18n-attr="aria-label" data-en-aria-label="Food" data-ar-aria-label="الأكل"></div>
+    <div class="chip-row chip-row--filters" id="filters" role="group" aria-label="Filters" data-i18n-attr="aria-label" data-en-aria-label="Filters" data-ar-aria-label="الفلاتر">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true"><span class="en">All</span><span class="ar" lang="ar">الكل</span></button>
+      <button class="chip" type="button" data-filter="chicken" aria-pressed="false"><span class="en">Chicken</span><span class="ar" lang="ar">دجاج</span></button>
+      <button class="chip" type="button" data-filter="meat" aria-pressed="false"><span class="en">Meat</span><span class="ar" lang="ar">لحم</span></button>
+      <button class="chip" type="button" data-filter="veg" aria-pressed="false"><span class="en">Veggie &amp; sweet</span><span class="ar" lang="ar">نباتي وحلا</span></button>
+      <button class="chip" type="button" data-filter="cheap" aria-pressed="false"><span class="en">Under 15 SAR</span><span class="ar" lang="ar">أقل من ١٥ ر.س</span></button>
+      <button class="chip" type="button" data-filter="light" aria-pressed="false"><span class="en">Under 600 kcal</span><span class="ar" lang="ar">أقل من ٦٠٠ سعرة</span></button>
+    </div>
+  </div>
+
+  <div class="container stage-grid">
+  <aside class="side side--craves" aria-labelledby="side-craves-title">
+    <h2 id="side-craves-title"><span class="en">Your cravings</span><span class="ar" lang="ar">مفضلتي</span></h2>
+    <div id="side-craves"></div>
+  </aside>
+  <div class="stage">
+    <p class="visually-hidden" id="deck-status" aria-live="polite"></p>
+    <div class="deck deck--app" id="deck">
+      <noscript><div class="deck__empty"><p>Turn on JavaScript to swipe the dishes.</p></div></noscript>
+    </div>
+    <div class="swipe-actions">
+      <button class="round round--sm" type="button" id="btn-undo" disabled data-i18n-attr="aria-label" data-en-aria-label="Undo" data-ar-aria-label="تراجع" aria-label="Undo"></button>
+      <button class="round round--no" type="button" id="btn-no" data-i18n-attr="aria-label" data-en-aria-label="Skip" data-ar-aria-label="تخطي" aria-label="Skip"></button>
+      <button class="round round--yes" type="button" id="btn-yes" data-i18n-attr="aria-label" data-en-aria-label="I crave this" data-ar-aria-label="أبيه" aria-label="I crave this"></button>
+      <button class="round round--sm round--info" type="button" id="btn-info" data-i18n-attr="aria-label" data-en-aria-label="Details" data-ar-aria-label="التفاصيل" aria-label="Details"></button>
+    </div>
+    <p class="preview-note"><span class="en">Preview: restaurants are real Riyadh names, photos are stand-ins, prices and calories are estimates until each restaurant confirms them.</span><span class="ar" lang="ar">نسخة تجريبية: أسماء المطاعم حقيقية من الرياض، الصور مؤقتة، والأسعار والسعرات تقديرية لين يأكدها كل مطعم.</span></p>
+  </div>
+  <aside class="side side--info" id="side-info"></aside>
+  </div>
+</main>
+
+<dialog class="sheet" id="dish-sheet" aria-labelledby="sheet-title"></dialog>
+<dialog class="sheet" id="crave-sheet" aria-labelledby="crave-title"></dialog>
+
+
+<script src="/js/data.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/swipe.js"></script>
+<script src="/js/dish.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/dev.js"></script>
+</body>
+</html>

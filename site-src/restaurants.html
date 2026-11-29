@@ -1,0 +1,61 @@
+<main id="main">
+  <div class="container page-head">
+    <h1><span class="en">Put your food in front of hungry Riyadh</span><span class="ar" lang="ar">خلّ أكلك قدام جوعانين الرياض</span></h1>
+    <p><span class="en">Free for the first 100 restaurants. After that, 5 SAR a month. Orders come straight to you.</span><span class="ar" lang="ar">مجاني لأول ١٠٠ مطعم. بعدها ٥ ريال بالشهر. والطلبات توصلك مباشرة.</span></p>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="container join">
+      <div style="display:grid;gap:var(--space-xl)">
+        <h2><span class="en">What you get</span><span class="ar" lang="ar">وش تحصل</span></h2>
+        <ul class="checks">
+          <li><span><b><span class="en">A card for every dish.</span><span class="ar" lang="ar">بطاقة لكل طبق.</span></b> <span class="en">Diners swipe your food, not a logo.</span><span class="ar" lang="ar">الزبون يشوف أكلك، مو بس شعارك.</span></span></li>
+          <li><span><b><span class="en">Your photos, your prices.</span><span class="ar" lang="ar">صورك وأسعارك.</span></b> <span class="en">Replace anything we collected from public sources.</span><span class="ar" lang="ar">بدّل أي معلومة جمعناها من المصادر العامة.</span></span></li>
+          <li><span><b><span class="en">Direct orders.</span><span class="ar" lang="ar">طلبات مباشرة.</span></b> <span class="en">WhatsApp, a phone call or your own delivery link.</span><span class="ar" lang="ar">واتساب، اتصال، أو رابط التوصيل حقك.</span></span></li>
+          <li><span><b><span class="en">Dish reviews you can answer.</span><span class="ar" lang="ar">تقييمات تقدر ترد عليها.</span></b> <span class="en">Know which dish people love.</span><span class="ar" lang="ar">اعرف أي طبق يحبونه الناس.</span></span></li>
+        </ul>
+        <div class="tile tile--lime" style="min-height:0;rotate:-1deg">
+          <h3><span class="en">Already listed?</span><span class="ar" lang="ar">مطعمك موجود؟</span></h3>
+          <p><span class="en">We may have added your restaurant from public information. Claim it with the form and we’ll hand it over.</span><span class="ar" lang="ar">يمكن ضفنا مطعمك من معلومات عامة. سجّل بالنموذج ونسلّمك الصفحة.</span></p>
+        </div>
+      </div>
+
+      <form data-endpoint="" data-form="restaurant" novalidate>
+        <h2 style="font-size:var(--text-2xl)"><span class="en">Claim your spot</span><span class="ar" lang="ar">احجز مكانك</span></h2>
+        <div class="field">
+          <label for="r-name"><span class="en">Restaurant name</span><span class="ar" lang="ar">اسم المطعم</span></label>
+          <input id="r-name" name="restaurant" required autocomplete="organization">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="r-person"><span class="en">Your name</span><span class="ar" lang="ar">اسمك</span></label>
+            <input id="r-person" name="name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="r-phone"><span class="en">Mobile (WhatsApp)</span><span class="ar" lang="ar">الجوال (واتساب)</span></label>
+            <input id="r-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" pattern="^(\+?966|0)?5[0-9]{8}$" placeholder="05xxxxxxxx">
+            <small><span class="en">A Saudi mobile, like 05xxxxxxxx</span><span class="ar" lang="ar">رقم سعودي مثل 05xxxxxxxx</span></small>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="r-area"><span class="en">Neighbourhood</span><span class="ar" lang="ar">الحي</span></label>
+            <input id="r-area" name="area" required placeholder="Olaya" data-i18n-attr="placeholder" data-en-placeholder="Olaya" data-ar-placeholder="العليا">
+          </div>
+          <div class="field">
+            <label for="r-branches"><span class="en">Branches</span><span class="ar" lang="ar">عدد الفروع</span></label>
+            <select id="r-branches" name="branches">
+              <option value="1">1</option><option value="2-5">2–5</option><option value="6-20">6–20</option><option value="20+">20+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="r-maps"><span class="en">Google Maps link (optional)</span><span class="ar" lang="ar">رابط قوقل ماب (اختياري)</span></label>
+          <input id="r-maps" name="maps" type="url" inputmode="url" placeholder="https://maps.app.goo.gl/…">
+        </div>
+        <button class="btn btn--primary" type="submit"><span class="en">Claim my free spot</span><span class="ar" lang="ar">احجز مكاني المجاني</span></button>
+        <p class="form-help" id="r-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>

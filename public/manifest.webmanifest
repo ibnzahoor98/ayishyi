@@ -1,0 +1,12 @@
+{
+  "name": "Ayishyi | أي شي",
+  "short_name": "Ayishyi",
+  "description": "Swipe Riyadh's food dish by dish and order direct.",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#f6f1e9",
+  "theme_color": "#f6f1e9",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

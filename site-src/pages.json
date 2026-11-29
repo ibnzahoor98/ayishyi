@@ -1,0 +1,89 @@
+[
+  {
+    "src": "index.html", "out": "index.html", "path": "/", "active": "home",
+    "title": "Ayishyi: swipe Riyadh’s food, order direct",
+    "titleAr": "أي شي: اسحب على أكل الرياض واطلب مباشرة",
+    "desc": "Search what you crave, from shawarma and burgers to mandi and kunafa. Swipe Riyadh restaurants dish by dish with prices, calories and reviews, then order straight from the restaurant.",
+    "descAr": "اكتب وش تشتهي، من الشاورما والبرجر للمندي والكنافة. اسحب بين أطباق مطاعم الرياض مع السعر والسعرات والتقييمات، واطلب من المطعم مباشرة.",
+    "image": "/img/siria.jpg",
+    "scripts": ["/js/swipe.js", "/js/dish.js", "/js/home.js"],
+    "jsonld": [
+      { "@context": "https://schema.org", "@type": "Organization", "name": "Ayishyi", "alternateName": "أي شي", "url": "https://ayishyi.com/", "logo": "https://ayishyi.com/favicon.svg", "areaServed": { "@type": "City", "name": "Riyadh" }, "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" } },
+      { "@context": "https://schema.org", "@type": "WebSite", "name": "Ayishyi", "url": "https://ayishyi.com/", "inLanguage": ["en", "ar"] },
+      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        { "@type": "Question", "name": "Is Ayishyi free for diners?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Searching, swiping and saving dishes costs nothing." } },
+        { "@type": "Question", "name": "Do you deliver the food?", "acceptedAnswer": { "@type": "Answer", "text": "No. You order from the restaurant directly, by message, call or their own delivery." } },
+        { "@type": "Question", "name": "How accurate are the calories?", "acceptedAnswer": { "@type": "Answer", "text": "They are estimates for a typical serving and are labelled that way. When a restaurant gives us its own numbers, we show those instead." } },
+        { "@type": "Question", "name": "What does it cost a restaurant?", "acceptedAnswer": { "@type": "Answer", "text": "Nothing for the first 100 restaurants. After that, 5 SAR a month." } }
+      ] }
+    ]
+  },
+  {
+    "src": "app.html", "out": "app.html", "path": "/app", "chrome": "app", "bodyClass": "app-body",
+    "title": "Explore food in Riyadh | Ayishyi",
+    "titleAr": "استكشف أكل الرياض | أي شي",
+    "desc": "Swipe right on what you crave: shawarma, burgers, broast, mandi, falafel and kunafa from Riyadh restaurants, with estimated prices and calories.",
+    "descAr": "اسحب يمين على اللي تشتهيه: شاورما، برجر، بروست، مندي، فلافل وكنافة من مطاعم الرياض، مع أسعار وسعرات تقديرية.",
+    "image": "/img/wrap-lavash.jpg",
+    "scripts": ["/js/swipe.js", "/js/dish.js", "/js/app.js"]
+  },
+  {
+    "src": "restaurants.html", "out": "restaurants.html", "path": "/restaurants", "active": "restaurants",
+    "title": "List your Riyadh restaurant free | Ayishyi",
+    "titleAr": "سجّل مطعمك في الرياض مجانًا | أي شي",
+    "desc": "The first 100 Riyadh restaurants list free, then 5 SAR a month. Show every dish on a swipe card and take orders directly.",
+    "descAr": "أول ١٠٠ مطعم في الرياض مجانًا، بعدها ٥ ريال بالشهر. اعرض كل طبق على بطاقة واستقبل الطلبات مباشرة.",
+    "image": "/img/plate-variant.jpg"
+  },
+  {
+    "src": "blog/index.html", "out": "blog/index.html", "path": "/blog", "active": "blog",
+    "title": "Blog | Ayishyi", "titleAr": "المدونة | أي شي",
+    "desc": "Riyadh food guides and notes from the Ayishyi team.",
+    "descAr": "أدلة أكل الرياض وأخبار فريق أي شي.",
+    "image": "/img/shawarma3.jpg"
+  },
+  {
+    "src": "blog/riyadh-shawarma-styles.html", "out": "blog/riyadh-shawarma-styles.html", "path": "/blog/riyadh-shawarma-styles", "active": "blog", "ogType": "article",
+    "title": "Saj, samoon or plate: Riyadh shawarma styles explained | Ayishyi",
+    "titleAr": "صاج، صامولي أو صحن: دليل أنواع شاورما الرياض | أي شي",
+    "desc": "Arabic sandwich, saj, samoon, sarookh or plate: a quick guide to the shawarma styles you’ll find in Riyadh.",
+    "descAr": "خبز عربي، صاج، صامولي، صاروخ أو صحن: دليل سريع لأنواع الشاورما في الرياض.",
+    "image": "/img/shawarma3.jpg",
+    "jsonld": [{ "@context": "https://schema.org", "@type": "Article", "headline": "Saj, samoon or plate: Riyadh shawarma, explained", "datePublished": "2026-11-29", "author": { "@type": "Organization", "name": "Ayishyi" }, "publisher": { "@type": "Organization", "name": "Ayishyi" }, "image": "https://ayishyi.com/img/shawarma3.jpg", "inLanguage": ["en", "ar"] }]
+  },
+  {
+    "src": "blog/how-we-estimate-calories.html", "out": "blog/how-we-estimate-calories.html", "path": "/blog/how-we-estimate-calories", "active": "blog", "ogType": "article",
+    "title": "How we estimate shawarma calories | Ayishyi",
+    "titleAr": "كيف نقدّر سعرات الشاورما | أي شي",
+    "desc": "Where the calorie number on each Ayishyi card comes from, and when the restaurant’s own figure replaces it.",
+    "descAr": "من وين يجي رقم السعرات في بطاقات أي شي، ومتى ينحط رقم المطعم بداله.",
+    "image": "/img/platter.jpg",
+    "jsonld": [{ "@context": "https://schema.org", "@type": "Article", "headline": "How we estimate calories", "datePublished": "2026-11-29", "author": { "@type": "Organization", "name": "Ayishyi" }, "publisher": { "@type": "Organization", "name": "Ayishyi" }, "image": "https://ayishyi.com/img/platter.jpg", "inLanguage": ["en", "ar"] }]
+  },
+  {
+    "src": "blog/why-the-first-100-are-free.html", "out": "blog/why-the-first-100-are-free.html", "path": "/blog/why-the-first-100-are-free", "active": "blog", "ogType": "article",
+    "title": "Why the first 100 Riyadh restaurants list free | Ayishyi",
+    "titleAr": "ليش أول ١٠٠ مطعم في الرياض مجانًا | أي شي",
+    "desc": "Free for the first 100 restaurants, then 5 SAR a month, and orders go straight to the restaurant. Our deal, in plain words.",
+    "descAr": "مجاني لأول ١٠٠ مطعم، بعدها ٥ ريال بالشهر، والطلبات تروح للمطعم مباشرة. اتفاقنا بكلام واضح.",
+    "image": "/img/wrap-handmade.jpg",
+    "jsonld": [{ "@context": "https://schema.org", "@type": "Article", "headline": "Why the first 100 restaurants are free", "datePublished": "2026-11-29", "author": { "@type": "Organization", "name": "Ayishyi" }, "publisher": { "@type": "Organization", "name": "Ayishyi" }, "image": "https://ayishyi.com/img/wrap-handmade.jpg", "inLanguage": ["en", "ar"] }]
+  },
+  {
+    "src": "terms.html", "out": "terms.html", "path": "/terms",
+    "title": "Terms of use | Ayishyi", "titleAr": "شروط الاستخدام | أي شي",
+    "desc": "The terms for using Ayishyi as a diner or a restaurant in Saudi Arabia.",
+    "descAr": "شروط استخدام أي شي للزباين والمطاعم في السعودية."
+  },
+  {
+    "src": "privacy.html", "out": "privacy.html", "path": "/privacy",
+    "title": "Privacy policy | Ayishyi", "titleAr": "سياسة الخصوصية | أي شي",
+    "desc": "What Ayishyi collects, why, and your rights under the Saudi Personal Data Protection Law.",
+    "descAr": "وش يجمع أي شي، وليش، وحقوقك حسب نظام حماية البيانات الشخصية."
+  },
+  {
+    "src": "404.html", "out": "404.html", "path": "/404", "sitemap": false,
+    "title": "Page not found | Ayishyi", "titleAr": "الصفحة غير موجودة | أي شي",
+    "desc": "This page doesn’t exist.", "descAr": "هالصفحة مو موجودة."
+  }
+]
